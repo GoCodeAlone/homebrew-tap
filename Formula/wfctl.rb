@@ -1,28 +1,28 @@
 class Wfctl < Formula
   desc "CLI for the workflow orchestration engine — validate, inspect, deploy, and manage configs"
   homepage "https://github.com/GoCodeAlone/workflow"
-  version "0.85.4"
+  version "0.87.0"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
       url "https://github.com/GoCodeAlone/workflow/releases/download/v#{version}/wfctl-darwin-amd64"
-      sha256 "7b8145a7c7a08ff6216d3612b8d0790f4a029ad4289bd16c3e6b275e2f809789"
+      sha256 "f9e4d9aab3a1808a5b4f4ef1afe967f44bf688442587b94f6e955d749fae24fb"
     end
     on_arm do
       url "https://github.com/GoCodeAlone/workflow/releases/download/v#{version}/wfctl-darwin-arm64"
-      sha256 "c860db1cfc57b34702b05a4baf7ebba932d56415e8b1030610774365ceed767d"
+      sha256 "41dfd603145c0afdb6be05c65d760eb676b77760a1039afe3968102fd63dd6e5"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/GoCodeAlone/workflow/releases/download/v#{version}/wfctl-linux-amd64"
-      sha256 "bd6d7e52d8aadd19106c3886b89bc5d24e5fe0ff37f1567156eb1b857b30120e"
+      sha256 "50e35f55d433f570b5f0e45274e8f505127c433c7e828917eb101a8e49995fc1"
     end
     on_arm do
       url "https://github.com/GoCodeAlone/workflow/releases/download/v#{version}/wfctl-linux-arm64"
-      sha256 "28631d1a9d28d288d4dc1379cc531bf3e71bd27906832282b2d5961e04930c45"
+      sha256 "c9436c6d39e823718afbd770526ad70b1bce0231e09eb8ef3e53953184ae4910"
     end
   end
 
